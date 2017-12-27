@@ -20,9 +20,9 @@
 
 ## 4. Fonctionnalité additionnelles  : 
 * Configuration en réseau (connexion par navigateur en réseau local) :
-    •Gestion de la configuration par le Raspberry Pi en wi-fi (serveur Apache local)
-    •Modification de la liste de numéros autorisés à agir sur le système
-    •Actions activées / désactivées
-    •Paramétrage Carte SIM du serveur
-    •Reset module si problème avec les SMS (en cas de problème)
-    •Accès aux log complets du système
+    + Gestion de la configuration par le Raspberry Pi en wi-fi (serveur Apache local)
+    + Modification de la liste de numéros autorisés à agir sur le système
+    + Actions activées / désactivées
+    + Paramétrage Carte SIM du serveur
+    + Reset module (en cas de problème)
+    + Accès aux log complets du système
